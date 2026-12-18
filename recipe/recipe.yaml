@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.4.7"
+  version: "4.4.8"
 
 package:
   name: django-import-export
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-import-export/django_import_export-${{ version }}.tar.gz
-  sha256: 529c4d886c62946da2ff8a7cf5e925c05f91f5ea6b7b1b5a476f3cb0e359edcb
+  sha256: deee808cdd98811d00b13f7a1901eaacf8f6201a1ad91f0ee137e22f155a0158
 
 build:
   number: 0
